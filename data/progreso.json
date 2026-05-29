@@ -1,0 +1,83 @@
+﻿{
+    "generatedAt":  "2026-05-29 12:57:45",
+    "excelLastWrite":  "2026-05-29 12:29:44",
+    "total":  91,
+    "goalTotal":  700,
+    "overallPercent":  13,
+    "reachedCount":  1,
+    "careerCount":  9,
+    "careers":  [
+                    {
+                        "name":  "Ciencias básicas",
+                        "current":  19,
+                        "goal":  14,
+                        "percent":  135.7,
+                        "missing":  0,
+                        "reached":  true
+                    },
+                    {
+                        "name":  "Derecho",
+                        "current":  6,
+                        "goal":  28,
+                        "percent":  21.4,
+                        "missing":  22,
+                        "reached":  false
+                    },
+                    {
+                        "name":  "Salud",
+                        "current":  18,
+                        "goal":  129,
+                        "percent":  14,
+                        "missing":  111,
+                        "reached":  false
+                    },
+                    {
+                        "name":  "Arte y Arquitectura",
+                        "current":  5,
+                        "goal":  40,
+                        "percent":  12.5,
+                        "missing":  35,
+                        "reached":  false
+                    },
+                    {
+                        "name":  "Administración y comercio",
+                        "current":  15,
+                        "goal":  129,
+                        "percent":  11.6,
+                        "missing":  114,
+                        "reached":  false
+                    },
+                    {
+                        "name":  "Educación",
+                        "current":  7,
+                        "goal":  63,
+                        "percent":  11.1,
+                        "missing":  56,
+                        "reached":  false
+                    },
+                    {
+                        "name":  "Ciencias sociales",
+                        "current":  6,
+                        "goal":  77,
+                        "percent":  7.8,
+                        "missing":  71,
+                        "reached":  false
+                    },
+                    {
+                        "name":  "Tecnología",
+                        "current":  15,
+                        "goal":  196,
+                        "percent":  7.7,
+                        "missing":  181,
+                        "reached":  false
+                    },
+                    {
+                        "name":  "Agropecuaria",
+                        "current":  0,
+                        "goal":  24,
+                        "percent":  0,
+                        "missing":  24,
+                        "reached":  false
+                    }
+                ]
+}

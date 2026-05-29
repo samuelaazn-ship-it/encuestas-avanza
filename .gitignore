@@ -1,0 +1,6 @@
+*.xlsx
+*.docx
+*.pdf
+*.log
+~$*
+node_modules/

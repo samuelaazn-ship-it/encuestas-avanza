@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Avance de encuestas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Encuestas Avanza</p>
+          <h1>Avance por Área de Estudio</h1>
+        </div>
+        <div class="status" id="status">Cargando...</div>
+      </section>
+
+      <section class="summary" aria-label="Resumen general">
+        <article>
+          <span>Total</span>
+          <strong id="total">0</strong>
+          <small>encuestas registradas</small>
+        </article>
+        <article>
+          <span>Meta global</span>
+          <strong id="goalTotal">0</strong>
+          <small id="overallPercent">0% completado</small>
+        </article>
+        <article>
+          <span>Metas alcanzadas</span>
+          <strong id="reachedCount">0/0</strong>
+          <small>áreas con objetivo cumplido</small>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panelHead">
+          <div>
+            <h2>Estado por Área de Estudio</h2>
+            <p id="lastUpdate">Sin datos todavía</p>
+          </div>
+          <button id="refresh" type="button" title="Actualizar ahora" aria-label="Actualizar ahora">
+            <span aria-hidden="true">↻</span>
+          </button>
+        </div>
+        <div class="careerList" id="careerList"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
